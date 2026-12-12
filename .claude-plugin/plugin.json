@@ -1,0 +1,24 @@
+{
+  "name": "sightline",
+  "version": "1.0.0",
+  "description": "A design process for AI coding agents that looks before it builds: real imagery, real products opened in the browser, one idea, mockups you approve, then the build. Three skills (ui-design, ui-web, ui-mobile) and a reviewer that fails screens with no idea.",
+  "author": {
+    "name": "Debayan G",
+    "url": "https://github.com/debz-g"
+  },
+  "license": "GPL-3.0",
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "anti-slop",
+    "web",
+    "jetpack-compose",
+    "android",
+    "react",
+    "tailwind",
+    "review"
+  ],
+  "homepage": "https://github.com/debz-g/sightline#readme",
+  "repository": "https://github.com/debz-g/sightline"
+}

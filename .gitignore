@@ -1,0 +1,7 @@
+# Personal, kept local: your own taste and case studies from private projects.
+skills/ui-design/taste.md
+skills/ui-design/case-studies/*
+!skills/ui-design/case-studies/night-city.md
+# Locally installed third-party skills with their own licences.
+vendor-skills/
+.DS_Store

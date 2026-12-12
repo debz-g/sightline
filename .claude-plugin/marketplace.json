@@ -1,0 +1,18 @@
+{
+  "name": "sightline",
+  "owner": {
+    "name": "Debayan G",
+    "url": "https://github.com/debz-g"
+  },
+  "plugins": [
+    {
+      "name": "sightline",
+      "description": "Three design skills (ui-design, ui-web, ui-mobile) and a ui-reviewer agent that fails screens with no idea.",
+      "source": "./",
+      "category": "design"
+    }
+  ],
+  "metadata": {
+    "description": "Sightline: a design process for AI coding agents that looks before it builds."
+  }
+}
