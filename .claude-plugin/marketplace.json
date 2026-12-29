@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "sightline",
-      "description": "Three design skills (ui-design, ui-web, ui-mobile) and a ui-reviewer agent that fails screens with no idea.",
+      "description": "Four skills (ui-design, ui-web, ui-mobile, product-video) and a ui-reviewer agent that fails screens with no idea.",
       "source": "./",
       "category": "design"
     }

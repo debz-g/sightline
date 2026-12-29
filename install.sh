@@ -8,7 +8,7 @@ SKILLS_DIR="${HOME}/.claude/skills"
 AGENTS_DIR="${HOME}/.claude/agents"
 mkdir -p "$SKILLS_DIR" "$AGENTS_DIR"
 
-for s in ui-design ui-web ui-mobile; do
+for s in ui-design ui-web ui-mobile product-video; do
   ln -sfn "$ROOT/skills/$s" "$SKILLS_DIR/$s"
   echo "linked skill $s"
 done
@@ -17,7 +17,7 @@ echo "installed agent ui-reviewer"
 
 # Optional extras, only if present on this machine.
 if [ -d "$HOME/.dsh/skills" ]; then
-  for s in ui-design ui-web ui-mobile; do ln -sfn "$ROOT/skills/$s" "$HOME/.dsh/skills/$s"; done
+  for s in ui-design ui-web ui-mobile product-video; do ln -sfn "$ROOT/skills/$s" "$HOME/.dsh/skills/$s"; done
   echo "linked skills into ~/.dsh"
 fi
 if [ -d "$ROOT/vendor-skills/accesslint/accessibility-inspect" ]; then

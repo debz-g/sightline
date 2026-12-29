@@ -30,6 +30,7 @@ looking at real products and building from one idea produced the version that sh
 | **`ui-design`** | The entry point and the common process above, plus a craft checklist, real products by genre, four shared sources (recent.design, Lucide, SVGL, Fontshare) and unslop's catalogue of AI tells |
 | **`ui-web`** | Web only (React, Vite, Next, Tailwind): Hallmark's 16 anti-slop rules and its 50 themes as materials, Vercel's interface guidelines, web motion and accessibility, 21st.dev for single components, Hairline line figures |
 | **`ui-mobile`** | Android only (Jetpack Compose): the [Bedrock](https://github.com/Redfox-OSS/bedrock) design system by default, Compose rules, motion and gestures, checking on a device, Play Store assets |
+| **`product-video`** | Product films in code with [Remotion](https://www.remotion.dev): one idea, a camera, headlines and an original soundtrack locked to the picture, as a film for YouTube and a short cut for social. Comes with a starter kit and a checker. Remotion has its own licence; companies may need a paid one |
 | **`ui-reviewer`** agent | Reviews in this order: is there an idea, which AI tells are present, then craft. Verdict: Ship, Polish or Rework |
 
 `ui-design` picks the platform first and loads only `ui-web` or `ui-mobile`, so web rules never leak into an
@@ -47,7 +48,8 @@ claude plugin marketplace add debz-g/sightline
 claude plugin install sightline@sightline
 ```
 
-Start a new session. The skills appear as `sightline:ui-design`, `sightline:ui-web` and `sightline:ui-mobile`, and the
+Start a new session. The skills appear as `sightline:ui-design`, `sightline:ui-web`, `sightline:ui-mobile` and
+`sightline:product-video`, and the
 agent as `ui-reviewer`.
 
 ### With the skills CLI (Claude Code, Codex, Cursor and others)
@@ -66,7 +68,7 @@ git clone https://github.com/debz-g/sightline.git ~/sightline
 bash ~/sightline/install.sh
 ```
 
-This links the three skills into `~/.claude/skills` and copies the agent into `~/.claude/agents`. Re-run it after
+This links the four skills into `~/.claude/skills` and copies the agent into `~/.claude/agents`. Re-run it after
 `git pull`.
 
 ## Use it

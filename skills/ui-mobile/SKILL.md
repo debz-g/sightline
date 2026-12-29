@@ -49,5 +49,6 @@ touched screen in each state. Judge motion in a release build on a mid-range pho
   notifications) and realistic account data.
 - The first two screenshots sell: one benefit line over the device, readable at thumbnail size, in the app's own type
   and colour. Check Google Play's current size and count requirements before exporting rather than trusting memory.
+- Video: every store release gets one. Load the **`product-video`** skill for the film and the social cut.
 - Device mockups: shots.so (the user drives the export in the browser; prepare the raw screenshots and the
   composition).

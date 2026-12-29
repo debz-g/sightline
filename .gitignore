@@ -2,6 +2,10 @@
 skills/ui-design/taste.md
 skills/ui-design/case-studies/*
 !skills/ui-design/case-studies/night-city.md
+skills/product-video/examples.local.md
+skills/product-video/kit/node_modules/
+skills/product-video/kit/out/
+skills/product-video/kit/public/*
 # Locally installed third-party skills with their own licences.
 vendor-skills/
 .DS_Store
